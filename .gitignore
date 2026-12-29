@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+TestResults/
+
+# Node / Vite
+node_modules/
+dist/
+.npm
+
+# Local env / secrets
+.env
+appsettings.Development.json
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+*.tsbuildinfo
